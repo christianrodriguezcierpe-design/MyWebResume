@@ -96,8 +96,8 @@ const PrintResume = () => {
           {education.items.map((edu) => (
             <div key={edu.title} className="flex items-baseline justify-between gap-2">
               <span>
-                <span className="font-semibold">{edu.title}</span> — {edu.subtitle},{" "}
-                {edu.institution}
+                <span className="font-semibold">{edu.title}</span> — {edu.subtitle}
+                {edu.institution ? `, ${edu.institution}` : ""}
               </span>
               <span className="shrink-0 text-black/70">{edu.year}</span>
             </div>
