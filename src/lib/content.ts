@@ -28,7 +28,7 @@ export interface ToolCategory {
 export interface EducationItem {
   title: string;
   subtitle: string;
-  institution: string;
+  institution?: string; // omitted for entries that have no institution line
   year: string;
 }
 
@@ -152,7 +152,7 @@ export const content: Record<Lang, SiteContent> = {
         {
           title: "Process Improvement",
           description:
-            "Continuous improvement that leverages core Lean principles to raise delivery quality, consistency, and efficiency",
+            "Continuous improvement that leverages core Lean principles and task automation to raise delivery quality, consistency, and efficiency",
         },
       ],
     },
@@ -237,8 +237,8 @@ export const content: Record<Lang, SiteContent> = {
       ],
     },
     tools: {
-      heading: "Project Management",
-      subtitle: "Proficient in industry-standard tools and methodologies for effective project delivery",
+      heading: "Tools & Technical Skills",
+      subtitle: "Proficient in industry-standard project delivery tools and methodologies, and in the scripting and automation tools that support them",
       categories: [
         {
           category: "PM & Collaboration",
@@ -255,6 +255,10 @@ export const content: Record<Lang, SiteContent> = {
         {
           category: "Business & Productivity",
           tools: ["ERP / SAP", "MS Excel", "MS Word", "MS PowerPoint"],
+        },
+        {
+          category: "Scripting & Automation",
+          tools: ["Python", "PowerShell", "Node.js / TypeScript", "Task Scheduling"],
         },
       ],
     },
@@ -282,8 +286,7 @@ export const content: Record<Lang, SiteContent> = {
         {
           title: "Agentic AI & Local LLMs",
           subtitle: "Self-Directed Study",
-          institution: "Personal Projects",
-          year: "2025",
+          year: "2025 – Present",
         },
       ],
       languagesHeading: "Languages",
@@ -369,7 +372,7 @@ export const content: Record<Lang, SiteContent> = {
         },
         {
           title: "Mejora de Procesos",
-          description: "Mejora continua con enfoque Lean que eleva la calidad, consistencia y eficiencia de la entrega",
+          description: "Mejora continua con enfoque Lean y automatización de tareas que eleva la calidad, consistencia y eficiencia de la entrega",
         },
       ],
     },
@@ -454,8 +457,8 @@ export const content: Record<Lang, SiteContent> = {
       ],
     },
     tools: {
-      heading: "Gestión y Seguimiento de Proyectos",
-      subtitle: "Dominio de herramientas y metodologías estándar de la industria para una entrega efectiva de proyectos",
+      heading: "Herramientas y Capacidades Técnicas",
+      subtitle: "Dominio de herramientas y metodologías estándar de la industria para la entrega de proyectos, y de herramientas de scripting y automatización que las respaldan",
       categories: [
         {
           category: "Gestión & Colaboración",
@@ -472,6 +475,10 @@ export const content: Record<Lang, SiteContent> = {
         {
           category: "Negocio & Soporte Operativo",
           tools: ["ERP / SAP", "MS Excel", "MS Word", "MS PowerPoint"],
+        },
+        {
+          category: "Scripting & Automatización",
+          tools: ["Python", "PowerShell", "Node.js / TypeScript", "Programación de Tareas"],
         },
       ],
     },
@@ -499,8 +506,7 @@ export const content: Record<Lang, SiteContent> = {
         {
           title: "IA Agéntica y LLMs Locales",
           subtitle: "Autoaprendizaje",
-          institution: "Proyectos Personales",
-          year: "2025",
+          year: "2025 – Presente",
         },
       ],
       languagesHeading: "Idiomas",
