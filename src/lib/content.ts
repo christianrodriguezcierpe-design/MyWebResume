@@ -191,7 +191,7 @@ export const content: Record<Lang, SiteContent> = {
           highlights: [
             "Conducted scheduled compliance audits against local and international safety standards, documenting findings and tracking each issue through to closure",
             "Contributed to Lean continuous-improvement initiatives — standardized work, waste reduction, and process discipline",
-            "Owned quality documentation and reporting for critical safety processes — applying professional governance and issue-tracking discipline",
+            "Owned quality documentation and reporting for critical safety processes, automating recurring reports with macros and scripts — applying professional governance and issue-tracking discipline",
             "Managed corrective-action follow-up end to end — escalating non-conformities and verifying resolution through structured RAID and issue-management practices",
             "Facilitated comprehensive training and integration of new team members on internal methodologies and testing standards for inspection and regulatory compliance",
           ],
@@ -205,6 +205,7 @@ export const content: Record<Lang, SiteContent> = {
             "Coordinated an average portfolio of 20+ concurrent software projects within the PMO, plus 5-10 recurring, ongoing services, maintaining single-source visibility over delivery status, risks, and cross-project dependencies",
             "Portfolio included mission-critical, customer-facing systems — including nationwide ATM and POS networks — relied on daily by the country's entire banked population",
             "Led project monitoring and control, maintaining a success rate of over 95% through periodic KPI reporting and weekly status presentations to the executive team",
+            "Automated several recurring management reports through templates and automatic consolidation of data from multiple sources, using macros and scripts, significantly reducing report preparation time",
             "Served as primary liaison between clients and internal delivery teams, translating business needs into clear scope and managing expectations across the delivery cycle",
             "Maintained RAID logs and delivery documentation, standardizing status tracking and issue escalation across the PMO",
             "Provided project management support on critical projects, reducing the risk of deviation from strategic guidelines by partnering with project leaders on planning, prioritization, and resource allocation to keep delivery on schedule and within budget",
@@ -410,7 +411,7 @@ export const content: Record<Lang, SiteContent> = {
           highlights: [
             "Realicé auditorías de cumplimiento programadas frente a estándares de seguridad locales e internacionales, documentando hallazgos y dando seguimiento a cada incidencia hasta su cierre",
             "Contribuí a iniciativas de mejora continua Lean — trabajo estandarizado, reducción de desperdicios y disciplina de procesos",
-            "Responsable de la documentación y reportes de calidad de procesos críticos de seguridad — aplicando disciplina profesional de gobernanza y seguimiento de incidencias",
+            "Responsable de la documentación y los reportes de calidad de procesos críticos de seguridad, automatizando reportes recurrentes con macros y scripts — aplicando disciplina profesional de gobernanza y seguimiento de incidencias",
             "Gestioné el seguimiento de acciones correctivas de principio a fin — escalando no conformidades y verificando su resolución mediante prácticas estructuradas de gestión RAID y de incidencias",
             "Facilité la capacitación integral y la integración de nuevos miembros del equipo en las metodologías internas y los estándares de prueba para inspección y cumplimiento normativo",
           ],
@@ -424,6 +425,7 @@ export const content: Record<Lang, SiteContent> = {
             "Coordiné una cartera promedio de más de 20 proyectos de software simultáneos dentro de la PMO, además de 5 a 10 servicios recurrentes y permanentes, manteniendo visibilidad centralizada del estado de entrega, riesgos y dependencias entre proyectos",
             "La cartera incluía sistemas críticos de cara al cliente final — entre ellos redes nacionales de cajeros automáticos (ATM) y puntos de venta (POS) — utilizados a diario por toda la población bancarizada del país",
             "Lideré el control y seguimiento de proyectos, manteniendo una tasa de éxito del 95%+ a través de reportes periódicos de KPIs y presentaciones semanales de estatus ante la plana ejecutiva",
+            "Automaticé varios informes recurrentes para gerencia mediante plantillas y consolidación automática de datos de múltiples fuentes, con macros y scripts, reduciendo significativamente el tiempo de preparación",
             "Actué como enlace principal entre los clientes y los equipos internos de proyecto, traduciendo las necesidades del negocio en un alcance claro y gestionando expectativas durante todo el ciclo de entrega",
             "Mantuve registros RAID y documentación de entrega, estandarizando el seguimiento de estado y el escalamiento de incidencias en la PMO",
             "Brindé apoyo en gestión de proyectos críticos, reduciendo el riesgo de desviaciones respecto de los lineamientos estratégicos, colaborando con los líderes de proyecto en la planificación, priorización y asignación de recursos para cumplir los plazos y el presupuesto",
