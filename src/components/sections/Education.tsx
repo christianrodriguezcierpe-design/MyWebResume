@@ -39,7 +39,9 @@ const Education = () => {
                     {edu.title}
                   </h3>
                   <p className="text-accent text-sm mb-2">{edu.subtitle}</p>
-                  <p className="text-muted-foreground text-sm">{edu.institution}</p>
+                  {edu.institution && (
+                    <p className="text-muted-foreground text-sm">{edu.institution}</p>
+                  )}
                   <p className="text-muted-foreground/70 text-sm mt-1">{edu.year}</p>
                 </div>
               );
