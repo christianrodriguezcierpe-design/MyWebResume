@@ -5,12 +5,13 @@ import {
   Repeat,
   FileText,
   TrendingUp,
+  Workflow,
 } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 
 // Icons are kept here (not in content.ts) and matched by index to the
 // translated items. Keep this array's order in sync with competencies.items.
-const icons = [Target, BarChart3, Users, Repeat, FileText, TrendingUp];
+const icons = [Target, BarChart3, Users, Repeat, FileText, TrendingUp, Workflow];
 
 const Competencies = () => {
   const { t } = useLanguage();

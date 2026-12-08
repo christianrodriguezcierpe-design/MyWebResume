@@ -86,7 +86,7 @@ describe("content", () => {
     // fall back to a default icon past its end. Keep the counts in step so no
     // item silently renders the fallback.
     for (const lang of langs) {
-      expect(content[lang].competencies.items).toHaveLength(6);
+      expect(content[lang].competencies.items).toHaveLength(7);
       expect(content[lang].education.items).toHaveLength(4);
     }
   });

@@ -154,6 +154,11 @@ export const content: Record<Lang, SiteContent> = {
           description:
             "Continuous improvement that leverages core Lean principles and task automation to raise delivery quality, consistency, and efficiency",
         },
+        {
+          title: "Methodology Change Management",
+          description:
+            "Administering the change process for an internal delivery methodology — capturing improvement proposals and steering them end to end with stakeholders",
+        },
       ],
     },
     skills: {
@@ -208,6 +213,8 @@ export const content: Record<Lang, SiteContent> = {
             "Automated several recurring management reports through templates and automatic consolidation of data from multiple sources, using macros and scripts, significantly reducing report preparation time",
             "Served as primary liaison between clients and internal delivery teams, translating business needs into clear scope and managing expectations across the delivery cycle",
             "Maintained RAID logs and delivery documentation, standardizing status tracking and issue escalation across the PMO",
+            "After an internal restructuring moved the PMO under the Quality Management division, took on administration of the change-management process for the company's internal delivery methodology, alongside existing PMO responsibilities",
+            "Captured improvement proposals from delivery teams, project lessons learned, quality-control reviews, and PMO steering committee and board sessions; documented each one and managed it end to end with the stakeholders involved, driving continuous improvement of life-cycle processes, templates, and quality controls",
             "Provided project management support on critical projects, reducing the risk of deviation from strategic guidelines by partnering with project leaders on planning, prioritization, and resource allocation to keep delivery on schedule and within budget",
           ],
         },
@@ -374,6 +381,11 @@ export const content: Record<Lang, SiteContent> = {
           title: "Mejora de Procesos",
           description: "Mejora continua con enfoque Lean y automatización de tareas que eleva la calidad, consistencia y eficiencia de la entrega",
         },
+        {
+          title: "Gestión del Cambio Metodológico",
+          description:
+            "Administración del proceso de cambio de la metodología interna de entrega — canalizando propuestas de mejora y gestionándolas de principio a fin con las partes involucradas",
+        },
       ],
     },
     skills: {
@@ -428,6 +440,8 @@ export const content: Record<Lang, SiteContent> = {
             "Automaticé varios informes recurrentes para gerencia mediante plantillas y consolidación automática de datos de múltiples fuentes, con macros y scripts, reduciendo significativamente el tiempo de preparación",
             "Actué como enlace principal entre los clientes y los equipos internos de proyecto, traduciendo las necesidades del negocio en un alcance claro y gestionando expectativas durante todo el ciclo de entrega",
             "Mantuve registros RAID y documentación de entrega, estandarizando el seguimiento de estado y el escalamiento de incidencias en la PMO",
+            "Tras una reestructuración interna que integró la PMO a la Gerencia de Calidad, asumí la administración del proceso de gestión del cambio de la metodología interna de la empresa, en paralelo a mis responsabilidades en la PMO",
+            "Canalicé propuestas de mejora provenientes de los equipos, de lecciones aprendidas de proyectos, de instancias de control de calidad y de comités y directorios de seguimiento de la PMO; las documenté y gestioné de principio a fin con las partes involucradas, impulsando la mejora continua de procesos del ciclo de vida, plantillas y controles de calidad",
             "Brindé apoyo en gestión de proyectos críticos, reduciendo el riesgo de desviaciones respecto de los lineamientos estratégicos, colaborando con los líderes de proyecto en la planificación, priorización y asignación de recursos para cumplir los plazos y el presupuesto",
           ],
         },
