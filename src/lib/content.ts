@@ -89,6 +89,21 @@ export interface SiteContent {
     heading: string;
     items: AvailabilityItem[];
   };
+  // The general cover letter page (pages/CoverLetter.tsx, route /cover-letter).
+  // No company or job is named: it is the base letter handed to any employer.
+  // Kept as structured fields so the JobHunt importer can reuse it later.
+  // Never put the phone number here: the site and this repo are public.
+  coverLetter: {
+    linkLabel: string; // the Hero link that opens the letter
+    backLabel: string; // the letter's link back to the resume
+    heading: string;
+    salutation: string;
+    intro: string;
+    rolesLead: string;
+    roles: string[];
+    body: string[];
+    closing: string;
+  };
   contact: {
     heading: string;
     subtitle: string;
@@ -315,6 +330,27 @@ export const content: Record<Lang, SiteContent> = {
         },
       ],
     },
+    coverLetter: {
+      linkLabel: "Read my cover letter",
+      backLabel: "Back to resume",
+      heading: "Cover Letter",
+      salutation: "Dear Hiring Team,",
+      intro:
+        "I'm a project coordinator with more than 10 years of experience coordinating software delivery across banking, the public sector, and the automotive industry. For nearly a decade at Optimisa S.A., I coordinated a PMO portfolio of 20+ concurrent projects, including nationwide ATM and POS networks that the country's entire banked population relies on every day.",
+      rolesLead: "That experience fits several roles where I can contribute from day one:",
+      roles: [
+        "PMO / Project Coordinator — portfolio tracking, KPI reporting, and delivery governance",
+        "IT Project Lead / Delivery — scope, schedule, risk, and stakeholder alignment from start to finish",
+        "Functional / Business Analyst — translating business needs into clear scope between clients and delivery teams",
+        "Quality & Compliance — audits, corrective-action follow-up, and process improvement",
+      ],
+      body: [
+        "From 2022 to 2025 I worked as a Quality Control Specialist at Toyota Boshoku Canada, running compliance audits, following corrective actions through to closure, and contributing to Lean continuous improvement. I'm bringing that audit and process discipline back to project and PMO work, where it makes delivery more predictable and easier to audit.",
+        "I'm back in Chile in 2026 after a planned sabbatical year in Canada, during which I also kept building skills in agentic AI, local LLMs, and automation. I'm based in Valparaíso, available immediately, and open to on-site, hybrid, or fully remote work, as well as relocating within Chile or abroad.",
+        "I'd welcome the chance to talk about how I can help your team. You can reach me at the email above, and my full resume is on this site.",
+      ],
+      closing: "Kind regards,",
+    },
     contact: {
       heading: "Let's Connect",
       subtitle:
@@ -534,6 +570,27 @@ export const content: Record<Lang, SiteContent> = {
           value: "Clase B (Chile)\nClase G (Canadá)",
         },
       ],
+    },
+    coverLetter: {
+      linkLabel: "Leer mi carta de presentación",
+      backLabel: "Volver al CV",
+      heading: "Carta de Presentación",
+      salutation: "Estimado equipo de selección:",
+      intro:
+        "Soy coordinador de proyectos, con más de 10 años de experiencia coordinando la entrega de software en banca, sector público e industria automotriz. Durante casi una década en Optimisa S.A. coordiné en la PMO un portafolio de más de 20 proyectos simultáneos, entre ellos las redes nacionales de cajeros automáticos y puntos de venta que usa a diario toda la población bancarizada del país.",
+      rolesLead: "Esa experiencia calza con varios roles en los que puedo aportar desde el primer día:",
+      roles: [
+        "PMO / Coordinador de Proyectos — seguimiento de portafolio, reportes de KPIs y gobernanza de la entrega",
+        "Jefe de Proyecto TI / Delivery — alcance, plazos, riesgos y alineación de interesados de principio a fin",
+        "Analista Funcional / de Negocio — traducir las necesidades del negocio en un alcance claro entre clientes y equipos de desarrollo",
+        "Calidad y Cumplimiento — auditorías, seguimiento de acciones correctivas y mejora de procesos",
+      ],
+      body: [
+        "Entre 2022 y 2025 trabajé como Especialista en Control de Calidad en Toyota Boshoku Canadá, realizando auditorías de cumplimiento, dando seguimiento a acciones correctivas hasta su cierre y aportando a la mejora continua Lean. Hoy traigo esa disciplina de auditoría y de procesos de vuelta a la gestión de proyectos y a la PMO, donde hace que la entrega sea más predecible y fácil de auditar.",
+        "Estoy de regreso en Chile en 2026 tras un año sabático planificado en Canadá, en el que además seguí formándome en IA agéntica, LLMs locales y automatización. Vivo en Valparaíso, estoy disponible de inmediato y abierto a trabajo presencial, híbrido o 100% remoto, y a reubicarme dentro de Chile o en el extranjero.",
+        "Me encantaría conversar sobre cómo puedo aportar a su equipo. Pueden escribirme al correo indicado arriba, y mi CV completo está en este mismo sitio.",
+      ],
+      closing: "Saludos cordiales,",
     },
     contact: {
       heading: "Pongámonos en contacto",

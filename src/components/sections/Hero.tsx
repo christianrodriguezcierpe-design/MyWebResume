@@ -1,4 +1,5 @@
-import { MapPin, Mail } from "lucide-react";
+import { Link } from "react-router-dom";
+import { MapPin, Mail, FileText } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 
 const Hero = () => {
@@ -60,6 +61,16 @@ const Hero = () => {
                 {email}
               </a>
             </div>
+          </div>
+
+          <div className="mt-8 animate-fade-in-up" style={{ animationDelay: "0.6s" }}>
+            <Link
+              to="/cover-letter"
+              className="inline-flex items-center gap-2 rounded-full border border-accent/40 px-5 py-2 text-primary-foreground/80 hover:bg-accent hover:text-accent-foreground transition-all duration-300"
+            >
+              <FileText className="h-4 w-4" aria-hidden="true" />
+              {t.coverLetter.linkLabel}
+            </Link>
           </div>
         </div>
       </div>
