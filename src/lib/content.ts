@@ -175,12 +175,12 @@ export const content: Record<Lang, SiteContent> = {
       subtitle: "A decade of coordinating software delivery across banking, public sector, and automotive",
       roles: [
         {
-          title: "Relocation to Chile",
+          title: "Sabbatical in Canada & Return to Chile",
           company: "Open to new opportunities — Project Coordination, PMO & beyond",
           location: "Valparaíso, Chile",
           period: "Nov 2025 – Present",
           highlights: [
-            "Relocated from Canada to Chile and currently available for new project coordination and delivery roles",
+            "Back in Chile in 2026 after a planned sabbatical year in Canada; available immediately for project coordination and delivery roles",
           ],
         },
         {
@@ -258,7 +258,7 @@ export const content: Record<Lang, SiteContent> = {
         },
         {
           category: "Scripting & Automation",
-          tools: ["Python", "PowerShell", "Node.js / TypeScript", "Task Scheduling"],
+          tools: ["Python", "PowerShell", "Batch (CMD)", "Node.js / TypeScript", "Task Scheduling"],
         },
       ],
     },
@@ -284,7 +284,7 @@ export const content: Record<Lang, SiteContent> = {
           year: "2019",
         },
         {
-          title: "Agentic AI & Local LLMs",
+          title: "Agentic AI, Local LLMs & Automation",
           subtitle: "Self-Directed Study",
           year: "2025 – Present",
         },
@@ -395,12 +395,12 @@ export const content: Record<Lang, SiteContent> = {
       subtitle: "Una década coordinando la entrega de software en banca, sector público y automotriz",
       roles: [
         {
-          title: "Reubicación a Chile",
+          title: "Año Sabático en Canadá y Regreso a Chile",
           company: "Disponible para nuevas oportunidades — Coordinación de Proyectos, PMO y más",
           location: "Valparaíso, Chile",
           period: "Nov 2025 – Presente",
           highlights: [
-            "Me reubiqué desde Canadá a Chile y actualmente estoy disponible para nuevos roles de coordinación y entrega de proyectos",
+            "De regreso en Chile en 2026 tras un año sabático planificado en Canadá; disponible de inmediato para roles de coordinación y entrega de proyectos",
           ],
         },
         {
@@ -478,7 +478,7 @@ export const content: Record<Lang, SiteContent> = {
         },
         {
           category: "Scripting & Automatización",
-          tools: ["Python", "PowerShell", "Node.js / TypeScript", "Programación de Tareas"],
+          tools: ["Python", "PowerShell", "Batch (CMD)", "Node.js / TypeScript", "Programación de Tareas"],
         },
       ],
     },
@@ -504,7 +504,7 @@ export const content: Record<Lang, SiteContent> = {
           year: "2019",
         },
         {
-          title: "IA Agéntica y LLMs Locales",
+          title: "IA Agéntica, LLMs Locales y Automatización",
           subtitle: "Autoaprendizaje",
           year: "2025 – Presente",
         },
